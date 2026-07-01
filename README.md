@@ -1,7 +1,4 @@
 # Python-Mini-Projects
-My beginner Python projects and practice programs
-
-# Python Mini Projects
 
 Welcome to my Python Mini Projects repository.
 
